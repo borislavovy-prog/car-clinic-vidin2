@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Car Clinic Vidin</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f9f9f9; color: #333; }
+    header { background: #004080; color: white; text-align: center; padding: 20px 10px; }
+    header img { max-height: 80px; margin-bottom: 10px; }
+    nav { background: #0066cc; padding: 10px; display: flex; justify-content: center; gap: 20px; }
+    nav button { padding: 8px 16px; background: white; border: none; cursor: pointer; font-weight: bold; border-radius: 4px; }
+    nav button:hover { background: #cce0ff; }
+    section { max-width: 900px; margin: 30px auto; padding: 0 20px; }
+    h1, h2 { color: #004080; }
+    footer { text-align: center; padding: 15px; background: #eee; margin-top: 40px; font-size: 0.9em; }
+  </style>
+</head>
+<body>
+
+<header>
+  <img src="logo.png" alt="Car Clinic Vidin Logo" />
+  <h1 id="title">Car Clinic Vidin</h1>
+  <p id="subtitle">Your trusted auto service center in Vidin, Bulgaria</p>
+</header>
+
+<nav>
+  <button onclick="setLanguage('en')">EN</button>
+  <button onclick="setLanguage('bg')">BG</button>
+  <button onclick="setLanguage('ro')">RO</button>
+  <button onclick="setLanguage('tr')">TR</button>
+</nav>
+
+<section id="services">
+  <h2 id="services-title">Our Services</h2>
+  <article>
+    <h3 id="service-diagnostics-title">Vehicle Diagnostics</h3>
+    <p id="service-diagnostics-desc">We use modern equipment to quickly and accurately identify vehicle issues.</p>
+  </article>
+  <article>
+    <h3 id="service-oil-title">Oil Change</h3>
+    <p id="service-oil-desc">High-quality oil and filter changes to keep your engine healthy.</p>
+  </article>
+  <article>
+    <h3 id="service-repairs-title">General Repairs</h3>
+    <p id="service-repairs-desc">Brake, suspension, electrical system repairs — engine work is not done.</p>
+  </article>
+</section>
+
+<section id="contact">
+  <h2 id="contact-title">Contact & Working Hours</h2>
+  <p id="contact-address"><strong>Address:</strong> бул. „Панония“ 19, Vidin, Bulgaria</p>
+  <p id="contact-phone">Phone: +359 98 833 0979</p>
+  <p id="contact-hours">
+    Working Hours:<br />
+    Mon–Fri: 09:00–18:00<br />
+    Sat: 08:00–14:00<br />
+    Sun: Closed
+  </p>
+</section>
+
+<section id="photos">
+  <h2 id="photos-title">Gallery</h2>
+  <p id="photos-desc">Photos will appear here. Use the button below to add photos.</p>
+  <button id="photos-btn">Add/View Photos</button>
+</section>
+
+<footer>
+  <p id="footer-text">© 2025 Car Clinic Vidin. All rights reserved.</p>
+</footer>
+
+<script>
+  // Your multilingual translations and setLanguage() function goes here
+  // (You can copy the language script from the previous code I gave you)
+  // For brevity, not repeating here now, but I can provide it if you want!
+</script>
+
+</body>
+</html>
